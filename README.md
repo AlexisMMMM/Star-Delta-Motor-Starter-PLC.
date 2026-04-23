@@ -1,5 +1,5 @@
 # Star-Delta-Motor-Starter-PLC.
-Star-Delta Motor Starter — PLC S7-1500
+## Star-Delta Motor Starter — PLC S7-1500
 This project implements a star-delta motor starter using a Siemens S7-1511-1 PN CPU programmed in TIA Portal V21 with Ladder language. The purpose is to reduce inrush current during motor startup by connecting the motor windings in star configuration first, then transitioning to delta after a timed delay.
 The program runs on a Siemens S7-1511-1 PN CPU, firmware V4.1, developed in TIA Portal V21 using LAD. Simulation was performed using PLCSIM V21.
 Hardware inputs are Btn_Start at I0.0, Btn_Stop at I0.1, and Emergency_Stop at I0.2. Hardware outputs are Contactor_Main at Q0.1, Contactor_Star at Q0.2, Contactor_Delta at Q0.3, and Fault_Light at Q0.4. Internal marks are Motor_Running at M0.0, Star_Active at M0.1, and Delta_Active at M0.2. The star phase timer uses DB2 as its instance data block with a preset time of 10 seconds.
